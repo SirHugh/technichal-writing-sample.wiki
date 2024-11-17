@@ -40,6 +40,6 @@ To create an email link to, use the next syntax: [link] followed by (mailto:emai
 [Contact Me](mailto:hugo.qui777@gmail.com)
 
 ## Image from the repo
-To insert an image inside the wiki documentation use the same syntax to insert an email link [link] followed by (repository link). Example:
+To insert an image inside the wiki documentation start with a ! symbol follow by the email link to syntax -> [link] (repository link). Example:
 
-[an image](
+![an image](https://github.com/SirHugh/technichal-writing-sample/blob/main/images3131.jpeg)
