@@ -10,6 +10,7 @@ This document exposes the types of elements that can be added to a wiki document
 * Email link to 
 * Emage from the repository
 * Table of contents
+* Links to youtube videos
 
 ## Headings
  Heading can be marked using the simble # in front of a title. 
@@ -48,7 +49,7 @@ To insert an image inside the wiki documentation start with a ! symbol follow by
 ![an image](https://github.com/SirHugh/technichal-writing-sample/blob/main/images3131.jpeg)
 
 ## Table of contents
-To create a table of content with likns to the heading of the wiki documentation use a combination of ordered lists, and links like 1. [heading title] (heading-title). Example:
+To create a table of content with likns to the heading of the wiki documentation use a combination of ordered lists, kinks and the # symbol, like this 1. [#heading title] (#heading-title). Obs: Without the space between the square brackets and the parenthesis, [ ] ( ) Example:
 
 1. [Wiki Documentation](#Wiki-documentation)
 2. [Headings](#Headings)
