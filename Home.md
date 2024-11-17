@@ -1,12 +1,15 @@
-# This is a technical writing documentation test using the github markdown
+# Wiki documentation
+
+This is a technical writing documentation test using the github markdown
 
 This document exposes the types of elements that can be added to a wiki documentation using the github markdown language, elements such as:
 * Headigns
-* tables
-* unordered lists
-* ordered lists
-* email link to 
-* image from the repository
+* Tables
+* Unordered lists
+* Ordered lists
+* Email link to 
+* Emage from the repository
+* Table of contents
 
 ## Headings
  Heading can be marked using the simble # in front of a title. 
@@ -43,3 +46,11 @@ To create an email link to, use the next syntax: [link] followed by (mailto:emai
 To insert an image inside the wiki documentation start with a ! symbol follow by the email link to syntax -> [link] (repository link). Example:
 
 ![an image](https://github.com/SirHugh/technichal-writing-sample/blob/main/images3131.jpeg)
+
+## Table of contents
+To create a table of content with likns to the heading of the wiki documentation use a combination of ordered lists, and links like 1. [heading title] (heading-title). Example:
+
+1. [Wiki Documentation](#Wiki-documentation)
+2. [Headings](#Headings)
+3. [Tables](#Tables)
+4. [Ordered Lists](#Ordered-Lists)
