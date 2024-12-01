@@ -14,3 +14,6 @@ The Sige system povides the following functionalities and features:
 # Example
 * With this sistem you can acomplish a task like...
 * With feature two you can do ....
+
+### Go to homepage
+[Homepage](https://github.com/SirHugh/technichal-writing-sample/wiki)
